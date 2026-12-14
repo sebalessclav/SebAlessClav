@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/deepwater-profile-banner.svg" alt="Sebastian Clavijo Alessandri · AI Engineer · Web Systems · AI Environment" width="100%" />
+  <img src="assets/deepwater-profile-banner.svg" alt="Sebastian Clavijo Alessandri · Systems Engineer · AI Runtimes · Web Systems" width="100%" />
 </p>
 
 <h1 align="center">Hi, I’m Sebastian Clavijo Alessandri</h1>
 
 <p align="center">
-  <strong>AI Engineer · AI Runtimes &amp; Web Systems · Full-Stack</strong><br />
+  <strong>Systems Engineer · AI runtimes &amp; Web Systems · Full-Stack</strong><br />
   Bolivia · Building web systems powered by intelligent AI models &amp; zero-dependency runtimes
 </p>
 
@@ -17,7 +17,7 @@
 
 ---
 
-I am a Systems Engineer focused on building **web systems integrated with intelligent AI models** and high-performance, production-ready software—bridging **zero-dependency AI runtimes in Rust** with **full-stack web and mobile applications**.
+I am a Systems Engineer building high-performance AI runtimes in Rust and the web systems around them. Technical lead of a production legal case-management platform.
 
 ## Current focus
 
@@ -30,7 +30,7 @@ I am a Systems Engineer focused on building **web systems integrated with intell
 
 ### <img src="https://raw.githubusercontent.com/sebalessclav/archipielago/master/assets/favicon.svg" width="22" height="22" align="absmiddle" /> Archipiélago · Zero-dependency Rust AI runtime &amp; native trainer
 
-An Apache-2.0, pure-Rust (`std`-only) edge AI runtime and on-device training engine (`<1 MiB` binary, zero Python, zero CUDA Toolkit, zero external crates). Runs across CPUs (`AVX2+FMA`, `ARM64 NEON`) and NVIDIA/AMD/Intel GPUs (`OpenCL` fused kernels) with `<0.5 ms` zero-copy `mmap` loading, an OpenAI-compatible HTTP/SSE server, and native `LoRA` + `AdamW` fine-tuning (`archipielago train`).
+An Apache-2.0, pure-Rust (`std`-only) edge AI runtime and on-device training engine. Targets CPUs (`AVX2+FMA`, `ARM64 NEON`) and GPUs through `OpenCL` fused kernels, with an OpenAI-compatible HTTP/SSE server and native `LoRA` + `AdamW` fine-tuning (`archipielago train`).
 
 **Stack:** Rust · AVX2+FMA · OpenCL · C-ABI FFI · Zero-Copy `mmap`  
 **Status:** v0.9.0  
@@ -41,12 +41,6 @@ An Apache-2.0, pure-Rust (`std`-only) edge AI runtime and on-device training eng
 In active development. Nexa is being built to help businesses manage warehouse inventory and product distribution. GPS-supported delivery workflows are within the product’s planned scope.
 
 **Stack:** React · TypeScript · NestJS · PostgreSQL · Tailwind CSS
-
-### Tourism App · Travel &amp; destination discovery platform
-
-A mobile and web-oriented tourism platform designed to help travelers explore destinations, routes, and local experiences with structured location data and interactive navigation.
-
-**Stack:** Flutter · Dart · TypeScript · PostgreSQL
 
 ### FDS · Focused Data Store
 
@@ -66,11 +60,6 @@ Final degree project · Grade: **95/100**. A cross-platform Enterprise Resource 
 
 **Stack:** Node.js · Express · PostgreSQL · Vue.js · Vuetify · Flutter · Power BI
 
-### Market research app
-
-A mobile app for field data collection and structured survey work.
-
-**Stack:** Flutter · Dart
 
 ## Tech stack
 
@@ -184,11 +173,10 @@ A mobile app for field data collection and structured survey work.
 
 ## Education
 
-- **Systems Engineering**, Universidad Privada del Valle
-- **Data Analysis with Python**, Universidad Franz Tamayo (UniFranz) · **95/100**
-- **Machine Learning and Data Science**, Universidad Privada Boliviana · **96/100**
+- **Systems Engineering**, Universidad Privada del Valle · 2025
+- **Data Analysis with Python**, Universidad Franz Tamayo (UniFranz) · 2025 · **95/100**
+- **Machine Learning and Data Science** (diploma, 450 h), Universidad Privada Boliviana · 2026 · **96.86/100**
 
 ## Academic work
 
 Explore my academic repositories and project work at [SebastianClavijoA on GitHub](https://github.com/SebastianClavijoA).
-
