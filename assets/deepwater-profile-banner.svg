@@ -11,7 +11,26 @@
     .isle-main { fill: #0A2540; }
     .isle-mid { fill: #155E9E; }
     .isle-light { fill: #58B8F0; }
-    .ring { stroke: #CBDCEB; }
+    .ring {
+      stroke: #CBDCEB;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: orbit 36s linear infinite;
+    }
+
+    .i1 { animation: float 5.2s ease-in-out infinite; }
+    .i2 { animation: float 6.0s ease-in-out 0.8s infinite; }
+    .i3 { animation: float 5.6s ease-in-out 1.6s infinite; }
+    .i4 { animation: float 6.4s ease-in-out 2.2s infinite; }
+
+    @keyframes orbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
 
     @media (prefers-color-scheme: dark) {
       .bg { fill: #0B1628; stroke: #1B3152; }
@@ -32,10 +51,10 @@
   <!-- Minimal Archipiélago 4-island geometric mark -->
   <g transform="translate(930, 62)">
     <circle class="ring" cx="95" cy="88" r="84" fill="none" stroke-width="1.5" stroke-dasharray="4 6"/>
-    <rect class="isle-main" x="48" y="34" width="48" height="48" rx="14"/>
-    <rect class="isle-mid" x="108" y="48" width="34" height="34" rx="11"/>
-    <rect class="isle-light" x="34" y="96" width="38" height="38" rx="12"/>
-    <rect class="isle-main" x="84" y="94" width="60" height="44" rx="14"/>
+    <rect class="isle-main i1" x="48" y="34" width="48" height="48" rx="14"/>
+    <rect class="isle-mid i2" x="108" y="48" width="34" height="34" rx="11"/>
+    <rect class="isle-light i3" x="34" y="96" width="38" height="38" rx="12"/>
+    <rect class="isle-main i4" x="84" y="94" width="60" height="44" rx="14"/>
   </g>
 
   <!-- Typography -->
