@@ -1,32 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
-  <title id="title">DeepWater · Sebastian Clavijo Alessandri</title>
-  <desc id="description">Systems Engineer, Full-Stack Developer, Data and AI</desc>
-  <defs>
-    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0F2342"/>
-      <stop offset=".53" stop-color="#1C2127"/>
-      <stop offset="1" stop-color="#0C2F36"/>
-    </linearGradient>
-    <radialGradient id="plum" cx=".85" cy=".12" r=".74">
-      <stop stop-color="#4C2A5E" stop-opacity=".54"/>
-      <stop offset="1" stop-color="#4C2A5E" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent" x1="0" x2="1">
-      <stop stop-color="#8CC6CF"/>
-      <stop offset=".56" stop-color="#8FB0DE"/>
-      <stop offset="1" stop-color="#BFA2D1"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="320" rx="28" fill="url(#ocean)"/>
-  <rect width="1200" height="320" rx="28" fill="url(#plum)"/>
-  <g fill="none" stroke="#8CC6CF" stroke-opacity=".16" stroke-width="1.5">
-    <path d="M0 214c160-54 278 54 445 0s281-54 447 0 200 54 308 14"/>
-    <path d="M0 238c160-54 278 54 445 0s281-54 447 0 200 54 308 14"/>
-    <path d="M0 262c160-54 278 54 445 0s281-54 447 0 200 54 308 14"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Archipiélago · Sebastian Clavijo Alessandri</title>
+  <desc id="description">AI Engineer, Web Systems &amp; Applied AI, AI environment</desc>
+  <style>
+    .bg { fill: #F4F8FC; stroke: #DCE7F3; }
+    .kicker { fill: #4B6480; }
+    .name { fill: #0A2540; }
+    .sub { fill: #0F4C81; }
+    .brand { fill: #627D98; }
+    .bar { fill: #0F4C81; }
+    .isle-main { fill: #0A2540; }
+    .isle-mid { fill: #155E9E; }
+    .isle-light { fill: #58B8F0; }
+    .ring { stroke: #CBDCEB; }
+
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0B1628; stroke: #1B3152; }
+      .kicker { fill: #8CA6C5; }
+      .name { fill: #F4F8FC; }
+      .sub { fill: #6EC1F5; }
+      .brand { fill: #6F8CAD; }
+      .bar { fill: #58B8F0; }
+      .isle-main { fill: #58B8F0; }
+      .isle-mid { fill: #2B7EC1; }
+      .isle-light { fill: #164473; }
+      .ring { stroke: #1B3152; }
+    }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="1198" height="298" rx="20" stroke-width="1.5"/>
+
+  <!-- Minimal Archipiélago 4-island geometric mark -->
+  <g transform="translate(930, 62)">
+    <circle class="ring" cx="95" cy="88" r="84" fill="none" stroke-width="1.5" stroke-dasharray="4 6"/>
+    <rect class="isle-main" x="48" y="34" width="48" height="48" rx="14"/>
+    <rect class="isle-mid" x="108" y="48" width="34" height="34" rx="11"/>
+    <rect class="isle-light" x="34" y="96" width="38" height="38" rx="12"/>
+    <rect class="isle-main" x="84" y="94" width="60" height="44" rx="14"/>
   </g>
-  <rect x="70" y="58" width="44" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="70" y="98" fill="#B4BCC5" font-family="Arial, sans-serif" font-size="15" letter-spacing="4">SYSTEMS ENGINEER · BOLIVIA</text>
-  <text x="66" y="173" fill="#F6F5F2" font-family="Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Sebastian Clavijo Alessandri</text>
-  <text x="70" y="211" fill="url(#accent)" font-family="Arial, sans-serif" font-size="19" letter-spacing="2">FULL-STACK SOFTWARE · DATA · APPLIED AI</text>
-  <text x="1130" y="282" fill="#B4BCC5" fill-opacity=".72" font-family="monospace" font-size="12" text-anchor="end" letter-spacing="2">DEEPWATER</text>
+
+  <!-- Typography -->
+  <rect class="bar" x="72" y="64" width="36" height="3" rx="1.5"/>
+  <text class="kicker" x="72" y="102" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" letter-spacing="3.5">AI ENGINEER · BOLIVIA</text>
+  <text class="name" x="70" y="166" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">Sebastian Clavijo Alessandri</text>
+  <text class="sub" x="72" y="206" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" letter-spacing="1.2">AI RUNTIMES · WEB SYSTEMS · AI ENVIRONMENT</text>
+  <text class="brand" x="72" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">ARCHIPIÉLAGO</text>
 </svg>
