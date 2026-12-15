@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastian-clavijo-alessandri">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://sebclav-portfolio.sebasclavijoalessandri.workers.dev/">Portfolio</a>
+  <a href="https://sebastianclavijoalessandri.com/">Portfolio</a>
 </p>
 
 ---
