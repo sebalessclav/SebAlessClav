@@ -2,65 +2,86 @@
   <title id="title">Archipiélago · Sebastian Clavijo Alessandri</title>
   <desc id="description">AI Engineer, Web Systems &amp; Applied AI, AI environment</desc>
   <style>
-    .bg { fill: #F4F8FC; stroke: #DCE7F3; }
-    .kicker { fill: #4B6480; }
-    .name { fill: #0A2540; }
-    .sub { fill: #0F4C81; }
-    .brand { fill: #627D98; }
-    .bar { fill: #0F4C81; }
-    .isle-main { fill: #0A2540; }
-    .isle-mid { fill: #155E9E; }
-    .isle-light { fill: #58B8F0; }
-    .ring {
-      stroke: #CBDCEB;
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: orbit 36s linear infinite;
-    }
+    /* Deepwater 2.0: Swiss grid, hard rules, square corners, one burgundy accent, NASA-punk telemetry motion. */
+    .page  { fill: #EEF3F6; }
+    .grid  { stroke: #C2D3E0; }
+    .rule  { fill: #081C30; }
+    .bar   { fill: #7B1E2E; }
+    .block { fill: #7B1E2E; }
+    .kicker{ fill: #3F566C; }
+    .name  { fill: #081C30; }
+    .name2 { fill: #FFFFFF; }
+    .sub   { fill: #0C4A6E; }
+    .brand { fill: #3F566C; }
+    .reg   { stroke: #1C638F; }
+    .scan  { fill: #1C638F; }
+    .cursor{ fill: #1C638F; }
+    .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace; }
 
-    .i1 { animation: float 5.2s ease-in-out infinite; }
-    .i2 { animation: float 6.0s ease-in-out 0.8s infinite; }
-    .i3 { animation: float 5.6s ease-in-out 1.6s infinite; }
-    .i4 { animation: float 6.4s ease-in-out 2.2s infinite; }
+    /* Everything rests in its final state; the keyframes only describe where it comes from. */
+    .grow  { transform-box: fill-box; transform-origin: left center; animation: grow 600ms cubic-bezier(.7, 0, .2, 1) both; }
+    .rise  { animation: rise 600ms cubic-bezier(.2, 0, 0, 1) both; }
+    .flick { animation: flick 500ms steps(5, end) both; }
+    .fade  { animation: fade 700ms linear both; }
+    .scan  { animation: scan 9s linear 2.4s infinite; }
+    .cursor{ animation: blink 1.1s steps(1, end) infinite; }
 
-    @keyframes orbit {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-2.5px); }
-    }
+    .d1 { animation-delay: .10s; } .d2 { animation-delay: .25s; } .d3 { animation-delay: .40s; }
+    .d4 { animation-delay: .70s; } .d5 { animation-delay: 1.25s; } .d6 { animation-delay: .95s; } .d7 { animation-delay: 1.15s; }
+    .block.grow { animation-duration: 700ms; }
 
+    @keyframes grow  { from { transform: scaleX(0); } }
+    @keyframes rise  { from { opacity: 0; transform: translateY(10px); } }
+    @keyframes flick { from { opacity: 0; } }
+    @keyframes fade  { from { opacity: 0; } }
+    @keyframes scan  { 0% { transform: translateX(0); opacity: 0; } 4% { opacity: .55; } 96% { opacity: .55; } 100% { transform: translateX(1200px); opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .grow, .rise, .flick, .fade, .scan, .cursor { animation: none; }
+      .scan { opacity: 0; }
+    }
     @media (prefers-color-scheme: dark) {
-      .bg { fill: #0B1628; stroke: #1B3152; }
-      .kicker { fill: #8CA6C5; }
-      .name { fill: #F4F8FC; }
-      .sub { fill: #6EC1F5; }
+      .page  { fill: #05080F; }
+      .grid  { stroke: #1A2638; }
+      .rule  { fill: #FFFFFF; }
+      .kicker{ fill: #A3AFBF; }
+      .name  { fill: #FFFFFF; }
+      .sub   { fill: #6EC1F5; }
       .brand { fill: #6F8CAD; }
-      .bar { fill: #58B8F0; }
-      .isle-main { fill: #58B8F0; }
-      .isle-mid { fill: #2B7EC1; }
-      .isle-light { fill: #164473; }
-      .ring { stroke: #1B3152; }
+      .reg   { stroke: #7CC4EE; }
+      .scan, .cursor { fill: #7CC4EE; }
     }
   </style>
 
-  <rect class="bg" x="1" y="1" width="1198" height="298" rx="20" stroke-width="1.5"/>
+  <!-- Page, top rule and Swiss grid -->
+  <rect class="page" width="1200" height="300"/>
+  <g class="grid" stroke-width="1" fill="none">
+    <path d="M72,0 V300 M1128,0 V300"/>
+    <path d="M0,76 H1200 M0,232 H1200" stroke-dasharray="2 6"/>
+  </g>
+  <rect class="rule" x="0" y="0" width="1200" height="6"/>
 
-  <!-- Minimal Archipiélago 4-island geometric mark -->
-  <g transform="translate(930, 62)">
-    <circle class="ring" cx="95" cy="88" r="84" fill="none" stroke-width="1.5" stroke-dasharray="4 6"/>
-    <rect class="isle-main i1" x="48" y="34" width="48" height="48" rx="14"/>
-    <rect class="isle-mid i2" x="108" y="48" width="34" height="34" rx="11"/>
-    <rect class="isle-light i3" x="34" y="96" width="38" height="38" rx="12"/>
-    <rect class="isle-main i4" x="84" y="94" width="60" height="44" rx="14"/>
+  <!-- Telemetry scan line -->
+  <rect class="scan" x="0" y="6" width="2" height="294"/>
+
+  <!-- Registration marks -->
+  <g class="reg fade d7" stroke-width="1" fill="none">
+    <path d="M1100,30 H1116 M1108,22 V38"/>
+    <path d="M1100,270 H1116 M1108,262 V278"/>
   </g>
 
   <!-- Typography -->
-  <rect class="bar" x="72" y="64" width="36" height="3" rx="1.5"/>
-  <text class="kicker" x="72" y="102" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600" letter-spacing="3.5">AI ENGINEER · BOLIVIA</text>
-  <text class="name" x="70" y="166" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">Sebastian Clavijo Alessandri</text>
-  <text class="sub" x="72" y="206" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" letter-spacing="1.2">AI RUNTIMES · WEB SYSTEMS · AI ENVIRONMENT</text>
-  <text class="brand" x="72" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2">ARCHIPIÉLAGO</text>
+  <rect class="bar grow d1" x="72" y="64" width="36" height="4"/>
+  <text class="kicker mono rise d2" x="72" y="102" font-size="14" font-weight="600" letter-spacing="3.5">AI ENGINEER · BOLIVIA</text>
+
+  <text class="name sans rise d3" x="72" y="172" font-size="72" font-weight="700" letter-spacing="-3" textLength="545" lengthAdjust="spacingAndGlyphs">Sebastian Clavijo</text>
+  <!-- Burgundy block behind the surname: it sweeps in, then the word is typed on -->
+  <rect class="block grow d4" x="641" y="104" width="378" height="84"/>
+  <text class="name2 sans flick d5" x="661" y="172" font-size="72" font-weight="700" letter-spacing="-3" textLength="338" lengthAdjust="spacingAndGlyphs">Alessandri</text>
+
+  <text class="sub sans rise d6" x="72" y="214" font-size="18" font-weight="600" letter-spacing="1.2">AI RUNTIMES · WEB SYSTEMS · AI ENVIRONMENT</text>
+  <text class="brand mono rise d7" x="72" y="262" font-size="12" letter-spacing="2" textLength="290" lengthAdjust="spacing">ARCHIPIÉLAGO · DEEPWATER RESEARCH</text>
+  <rect class="cursor" x="372" y="252" width="7" height="12"/>
 </svg>
